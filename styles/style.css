@@ -1,0 +1,130 @@
+*{
+    margin: 0;
+    font-family: "Open Sans", sans-serif;
+}
+
+/* common style  */
+.coffee-color{
+    color: #E9B44C;
+}
+
+.navbar{
+    background-color: #2E2622;
+}
+.nav-item{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.nav-item div h3{
+    color: #E9B44C;
+    font-size: 26px;
+    cursor: pointer;
+}
+.nav-item div img{
+    cursor: pointer;
+}
+.nav-item ul{
+    display: flex;
+    gap: 20px;
+}
+
+.nav-item ul li{
+    list-style: none;
+    color: #FBF6EF;
+    cursor: pointer;
+}
+
+header{
+    background-image:  linear-gradient(to left, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.4)), url("../image/bg-image.avif");
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 90vh;
+    gap: 8px;
+}
+header h4{
+    color: #E9B44C;
+    font-weight: 400;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+header h1{
+    color: #FBF6EF;
+    font-size: 52px;
+    margin-bottom: 20px;
+}
+header p{
+    color: #F0E9DD;
+    margin-bottom: 30px;
+}
+header button{
+    background-color: #E9B44C;
+    color: black;
+    font-weight: 700;
+    font-size: 18px;
+    padding: 15px 25px;
+    border-radius: 30px;
+
+}
+
+.story-section{
+    display: flex;
+    padding: 80px 8%;
+    gap: 50px;
+    background-color: #f5f0e9;
+}
+
+.story-section img{
+    border-radius: 10px;
+}
+
+.story-section .story-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    
+}
+
+.story-section .story-content button{
+    width: 150px;
+}
+.story-section .story-content h2{
+    font-size: 30px;
+    color: #2E2622;
+}
+.story-section .story-content p{
+    font-size: 16px;
+    color: #2E2622;
+}
+.story-section .story-content button{
+    color: #2E2622;
+    font-weight: 700;
+    padding: 15px 8px;
+    background-color: #E9B44C;
+    border-radius: 25px;
+    border: none;
+}
+.menu-content{
+    text-align: center;
+}
+.menu-content p{
+    font-size: 13px;
+    color: #E9B44C;
+    margin-bottom: 15px;
+}
+.menu-content h3{
+    font-size: 34px;
+    
+}
