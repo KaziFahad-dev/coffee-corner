@@ -116,6 +116,11 @@ header button{
     border-radius: 25px;
     border: none;
 }
+
+.menu-section{
+    padding: 2% 8%;
+    background-color: #F1E7D8;
+}
 .menu-content{
     text-align: center;
 }
@@ -126,5 +131,74 @@ header button{
 }
 .menu-content h3{
     font-size: 34px;
+    margin-bottom: 30px;
     
+}
+
+.menu-card{
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.menu-card div{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    width: 100%;
+}
+
+.menu-card div img{
+    margin-bottom: 25px;
+}
+.menu-card div h3{
+    font-size: 19px;
+    font-weight: bold;
+    margin-bottom: 18px;
+    color: #2E2622;
+}
+.menu-card div p{
+    font-size: 16px;
+    color: #2E2622;
+    margin-bottom: 20px;
+}
+.menu-card div h4{
+    color: #E9B44C;
+    font-size: 18px;
+}
+
+.why-us-section{
+    padding: 2% 8%;
+}
+.why-us-top{
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.why-us-card{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    padding: 20px;
+}
+.why-us-card div img{
+    background-color: #2E2622;
+    padding: 15px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+.why-us-card div h3{
+    font-size: 18.7px;
+    color: #2E2622;
+    margin-bottom: 10px;
+
+}
+.why-us-card div p{
+    font-size: 16px;
+    color: #2E2622;
 }
